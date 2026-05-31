@@ -694,6 +694,11 @@ button { font-family: inherit; cursor: pointer; }
   transform: translateY(-2px);
   box-shadow: 0 8px 22px rgba(11, 37, 69, .1);
 }
+.contact-block__row--static:hover {
+  border-color: var(--line);
+  transform: none;
+  box-shadow: none;
+}
 .contact-block__label {
   font-size: 11px; letter-spacing: 4px;
   color: var(--orange); font-weight: 700;
