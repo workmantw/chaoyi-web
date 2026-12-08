@@ -301,7 +301,7 @@ button { font-family: inherit; cursor: pointer; }
 /* ============ SERVICES ============ */
 .services {
   display: grid; gap: 24px;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 }
 .card {
   background: #fff;
@@ -904,3 +904,31 @@ button { font-family: inherit; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }
+
+/* ============ FEATURED SERVICE (水塔) ============ */
+.hero__tagline {
+  margin-top: 14px;
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 700; letter-spacing: 2px;
+  color: rgba(255,255,255,.85);
+}
+.card--featured {
+  grid-column: 1 / -1;
+  position: relative;
+  border: 2px solid var(--orange);
+  background: linear-gradient(135deg, #fff 0%, #fff7ef 100%);
+  box-shadow: var(--shadow);
+}
+.card--featured h3 { font-size: 26px; color: var(--navy); }
+.card--featured p { font-size: 16px; max-width: 640px; }
+.card__badge {
+  position: absolute; top: 18px; right: 18px;
+  background: var(--orange); color: var(--navy);
+  font-size: 13px; font-weight: 800; letter-spacing: 2px;
+  padding: 5px 14px; border-radius: 999px;
+}
+.modal__right[hidden] { display: none; }
+@media (min-width: 820px) {
+  .modal__body:has(.modal__right[hidden]) { grid-template-columns: 1fr; }
+}
+.hero__title span { display: inline-block; white-space: nowrap; }

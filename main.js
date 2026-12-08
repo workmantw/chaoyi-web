@@ -1,9 +1,15 @@
 (() => {
   // ===== Service data (含分類圖片) =====
   const SERVICES = {
+    watertower: {
+      title: '水塔安裝 / 水塔漏水維修',
+      tag: '水塔 · 安裝 · 漏水維修',
+      items: ['新水塔安裝', '舊水塔汰換', '水塔漏水維修', '水塔進出水管更換', '浮球開關 / 水位控制維修', '水塔加壓馬達安裝'],
+      images: []
+    },
     emergency: {
-      title: '居家水電急修',
-      tag: '配電 · 燈具 · 急修',
+      title: '居家水電維修',
+      tag: '配電 · 燈具 · 維修',
       items: ['跳電查修', '電路走火檢測', '水管漏水', '燈具更換', '插座開關配置'],
       images: ['16727_0.jpg', '16732_0.jpg', '16736_0.jpg', '16745_0.jpg', '16746_0.jpg']
     },
@@ -88,6 +94,8 @@
     });
 
     modalGallery.innerHTML = '';
+    const modalRight = modalGallery.closest('.modal__right');
+    if (modalRight) modalRight.hidden = data.images.length === 0;
     data.images.forEach(file => {
       const src = `assets/images/${key}/${file}`;
       const fig = document.createElement('figure');
