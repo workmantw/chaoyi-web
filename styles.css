@@ -905,7 +905,7 @@ button { font-family: inherit; cursor: pointer; }
   * { animation: none !important; transition: none !important; }
 }
 
-/* ============ FEATURED SERVICE (水塔) ============ */
+/* ============ FEATURED SERVICE (水電統包) ============ */
 .hero__tagline {
   margin-top: 14px;
   font-size: clamp(16px, 2vw, 20px);
